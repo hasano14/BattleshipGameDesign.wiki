@@ -1,6 +1,13 @@
 # Team and Title Details
-This is my pass task 3.1 team.
-![](wiki/Jellyfish.jpg)
+## team members:
+1-Mohammed Thabit
+2-Muhammad Hafiz Radzali 
+3-Nosaev Denis
+## The title of the game:
+Battleship.
+pass task 3.1 team.
+
+
 
 ***
 

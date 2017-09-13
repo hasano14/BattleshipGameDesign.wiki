@@ -21,6 +21,7 @@ a battleship is a game for two players. It is played on ruled grids  on which th
 ***
 
 # User Interface
+The screen would be shown from a top down view of the board. The board will have grids where it shows the empty spaces and the ships input. On the left side of the screen, it shows the player board and on the right screen is the opponent board. The upper-right corner will show the scores gathered by the players. Hits will be shown on the board either miss or hit. At the main menu, it shows the **Start Game**, **Option**, **High Score**, and **Credit**.
 
 ***
 

@@ -29,10 +29,10 @@ Since the objective of the game is to sink all enemy's ships which location is u
 ***
 
 # Asset
--GIF of sinking ship
--GIF of ship caught in fire
--GIF of shot fired
--sound of shot fired
--sound of shot hitting the target
--picture of playing grid/board
+1. GIF of sinking ship
+2. GIF of ship caught in fire
+3. -GIF of shot fired
+4. -sound of shot fired
+5. -sound of shot hitting the target
+6. -picture of playing grid/board
 ***

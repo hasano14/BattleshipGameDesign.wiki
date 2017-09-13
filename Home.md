@@ -5,7 +5,7 @@
 3-Nosaev Denis
 ## The title of the game:
 Battleship.
-pass task 3.1 team.
+
 
 
 

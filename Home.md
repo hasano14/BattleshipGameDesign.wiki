@@ -24,9 +24,14 @@ Battleship.
 ***
 
 # Gameplay
-
+Since the objective of the game is to sink all enemy's ships which location is unknown, players take turns firing shots (guessing location of enemy's ship). Players don't know location of each other ships, but they can guess it try to foresee each other strategy. To fire a shot a player needs just to tell the guessed location on the playing grid. Once shot is fired, the location of ship and shot should be checked and in case a player has chosen correct location, he will be given a message "hit"; otherwise, the message is going to be "miss". If a player hits a ship, quantity of hit holes in the ship should be checked, so that if all the holes have been already hit, the ship is considered sunk and the player is given a message saying "you have sunk one more ship". Sounds of fired shots should be used when the shots are actually fired as well as a sound simulating hitting a ship would significantly improve the gameplay. Some kind of animation demonstrating ship caught by flame and sinking ship would be a good solution to improve visual perception.   
 ***
 
 # Asset
-
+-GIF of sinking ship
+-GIF of ship caught in fire
+-GIF of shot fired
+-sound of shot fired
+-sound of shot hitting the target
+-picture of playing grid/board
 ***

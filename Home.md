@@ -11,6 +11,7 @@ Battleship.
 a battleship is a game for two players. It is played on ruled grids  on which the players' fleets of ships are marked. The locations of the fleet are concealed from the other player. Players alternate turns calling "shots" at the other player's ships, and the objective of the game is to destroy the opposing player's fleet. Smartphones comes first as our target platform computers and PCs comes second. 2D is used as the visual style of the game as well as the audio style.
 ***
 # Game Screens and Flow
+[[Battleships.jpg]]
 ***
 # User Interface
 The screen would be shown from a top down view of the board. The board will have grids where it shows the empty spaces and the ships input. On the left side of the screen, it shows the player board and on the right screen is the opponent board. The upper-right corner will show the scores gathered by the players. Hits will be shown on the board either miss or hit. At the main menu, it shows the **Start Game**, **Option**, **High Score**, and **Credit**.

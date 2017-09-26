@@ -77,3 +77,5 @@ AIOptions.cs - enum which keeps all AI levels (e.g. easy, medium, hard)
 
 AIMediumPlayer.cs class which describes a type of AIPlayer where it will try and destroy a ship
 if it has found a ship. 
+Unused Files.
+DeploymentController.cs

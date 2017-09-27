@@ -4,6 +4,9 @@ Functions:
 2). Clicking the mouse will attack the location that mouse is over   
 It draws the game during attacking phase.
 
+DeploymentController.cs - class which controls the players actions
+during the deployment phase.
+
 EndingGameController.cs is responsible for managing the interactions at the end of a game.
 It draws the end of the game screen, shows the win/lose state.
 It handles input during the end of a game. 
@@ -77,5 +80,4 @@ AIOptions.cs - enum which keeps all AI levels (e.g. easy, medium, hard)
 
 AIMediumPlayer.cs class which describes a type of AIPlayer where it will try and destroy a ship
 if it has found a ship. 
-### Unused Files.
-DeploymentController.cs
+

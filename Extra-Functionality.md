@@ -6,7 +6,7 @@ Muhammad Hafiz Radzali
 * Change the music into a more engaging music.
 
 Mohammed Thabit
-* Redesign the main menu, and align it to the center of the screen.
+* Redesign the main menu, and align it to the centre of the screen.
 * Have a tutorial on how to play the game.
 
 Denis Nosaev

@@ -7,7 +7,7 @@ Muhammad Hafiz Radzali
 
 Mohammed Thabit
 * change the background of the main menu.
-* Add replay button.
+* Change the background music.
 
 Denis Nosaev
 * Develop AI unit which is smarter than previous one.

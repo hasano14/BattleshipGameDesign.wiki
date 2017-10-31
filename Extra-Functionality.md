@@ -7,8 +7,7 @@ Muhammad Hafiz Radzali
 
 Mohammed Thabit
 * change the background of the main menu.
-* change the theme.
-* Have a tutorial on how to play the game.
+* Add replay button.
 
 Denis Nosaev
 * Develop AI unit which is smarter than previous one.
